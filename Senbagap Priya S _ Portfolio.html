@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Senbagap Priya S | Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of a first-year computer science student at KPRIET, Coimbatore. Shows certifications, a hackathon, NCC and NSS activities as a logbook of projects; click an entry to read how it was developed. Styled like a ship's logbook in navy and signal red.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;600;800&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--paper:#eef3f4;--surface:#fbfdfd;--ink:#12263a;--muted:#4c6073;--line:#c5d3da;--signal:#c0392b;--on-signal:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0e1b29;--surface:#152638;--ink:#e6eef2;--muted:#9db1c0;--line:#2a4056;--signal:#ef6a5a;--on-signal:#0e1b29}}
+:root[data-theme="dark"]{--paper:#0e1b29;--surface:#152638;--ink:#e6eef2;--muted:#9db1c0;--line:#2a4056;--signal:#ef6a5a;--on-signal:#0e1b29}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 "Work Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Spectral,Georgia,serif;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 1.25rem}
+header.hero{padding:4rem 0 2.5rem;border-bottom:6px double var(--ink)}
+.hero h1{font-size:clamp(2.6rem,9vw,5rem);font-weight:800;letter-spacing:-.02em}
+.hero .role{font-family:Spectral,serif;font-size:1.35rem;margin:.75rem 0 0}
+.hero p.lead{max-width:60ch;color:var(--muted);margin:1rem 0 0}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:1.75rem;font-weight:500}
+nav a{text-decoration:none;border-bottom:2px solid transparent;padding:.15rem 0}
+nav a:hover{border-color:var(--signal)}
+section{padding:2.75rem 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.9rem;margin-bottom:1rem}
+.two{display:grid;gap:1.5rem 3rem;grid-template-columns:1fr}
+@media(min-width:700px){.two{grid-template-columns:1fr 1fr}}
+ul.plain{list-style:none;margin:0;padding:0}
+ul.plain li{padding:.4rem 0;border-bottom:1px dotted var(--line)}
+small,.meta{color:var(--muted)}
+.log{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.log li{border-bottom:1px solid var(--line)}
+.entry{all:unset;box-sizing:border-box;display:grid;grid-template-columns:7.5rem 1fr;gap:.25rem 1.25rem;width:100%;padding:1.1rem .5rem;cursor:pointer}
+.entry:hover,.entry:focus-visible{background:var(--surface)}
+.entry:focus-visible{outline:3px solid var(--signal);outline-offset:-3px}
+.entry .when{font-size:.9rem;color:var(--muted);padding-top:.25rem}
+.entry h3{font-size:1.3rem}
+.entry p{margin:.25rem 0 0;color:var(--muted)}
+.entry .open{color:var(--signal);font-weight:600;font-size:.95rem;margin-top:.4rem;display:block}
+@media(max-width:520px){.entry{grid-template-columns:1fr}}
+dialog{border:2px solid var(--ink);background:var(--surface);color:var(--ink);width:min(720px,calc(100% - 1.5rem));max-height:calc(100% - 2rem);padding:0;border-radius:4px;overflow:auto}
+dialog::backdrop{background:rgba(10,20,30,.65)}
+.d-head{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;padding:1.5rem 1.5rem 1rem;border-bottom:1px solid var(--line)}
+.d-head h3{font-size:1.8rem}
+.close{cursor:pointer;background:var(--signal);color:var(--on-signal);border:0;border-radius:3px;padding:.5rem .9rem;font:600 .95rem "Work Sans",sans-serif;flex:none}
+.d-body{padding:1.25rem 1.5rem 1.75rem}
+.d-body h4{font:700 1.15rem Spectral,serif;margin:1.5rem 0 .5rem}
+.d-body h4:first-child{margin-top:0}
+.stages{list-style:none;margin:0;padding:0 0 0 1.1rem;border-left:3px solid var(--signal)}
+.stages li{position:relative;padding:0 0 1rem 1rem}
+.stages li::before{content:"";position:absolute;left:-1.62rem;top:.5rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--surface);border:3px solid var(--signal)}
+.stages b{display:block}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
+.tags li{border:1px solid var(--ink);border-radius:2px;padding:.15rem .6rem;font-size:.9rem}
+footer{padding:2.5rem 0 3rem}
+footer a{font-weight:600}
+@media(prefers-reduced-motion:no-preference){dialog[open]{animation:rise .2s ease-out}@keyframes rise{from{transform:translateY(12px);opacity:0}}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<h1>Senbagap Priya S</h1>
+<p class="role">First-year B.E. Computer Science and Engineering, KPRIET</p>
+<p class="lead">I’m learning to program and exploring AI, cloud and data tools. This page is my logbook: each entry below opens to show how I worked through it.</p>
+<nav aria-label="Sections"><a href="#log">Project logbook</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main class="wrap">
+<section id="log">
+<h2>Project logbook</h2>
+<p class="meta">Select an entry to read how it was developed.</p>
+<ol class="log" id="logList"></ol>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="two">
+<ul class="plain"><li>C programming (beginner)</li><li>Basic computer knowledge</li><li>MATLAB basics</li></ul>
+<ul class="plain"><li>Machine learning with Python (course level)</li><li>Cloud fundamentals (AWS)</li><li>Salesforce administration and app building</li></ul>
+</div>
+</section>
+
+<section id="certs">
+<h2>Certifications</h2>
+<ul class="plain">
+<li>Salesforce Administrator &amp; App Builder, Simplilearn SkillUp <small>(15 Dec 2026)</small></li>
+<li>AWS Cloud Practitioner Essentials, AWS Training &amp; Certification <small>(19 Nov 2026)</small></li>
+<li>Introduction to Generative AI Studio, Google Cloud / Simplilearn SkillUp <small>(17 Nov 2026)</small></li>
+<li>Machine Learning Using Python, Simplilearn SkillUp <small>(17 Nov 2026)</small></li>
+<li>Introduction to Artificial Intelligence, Simplilearn SkillUp <small>(17 Nov 2026)</small></li>
+<li>General Knowledge, With Distinction, Science of Apps <small>(16 Nov 2026)</small></li>
+<li>MATLAB Onramp, 100% completion, MathWorks <small>(12 Nov 2026)</small></li>
+<li>Agentic AI Webinar, participation, Brand Monk Academy / NSDC <small>(11 Nov 2026)</small></li>
+<li>Hands-Only CPR, participation, American Heart Association / AIIMS <small>(10 Oct 2026)</small></li>
+</ul>
+</section>
+
+<section id="about">
+<h2>About</h2>
+<div class="two">
+<div>
+<p>I’m an enthusiastic first-year student who wants to strengthen my programming, explore emerging technologies and gain practical experience through learning and teamwork.</p>
+</div>
+<ul class="plain">
+<li><b>Degree:</b> B.E. Computer Science and Engineering, KPR Institute of Engineering and Technology (first year)</li>
+<li><b>School:</b> Government Higher Secondary School, Palayanoor (12th)</li>
+<li><b>Activities:</b> 2-TN Naval Cadet (NCC); Fusion Hackathon participant; NSS Rural Outreach and Community Empowerment</li>
+<li><b>Based in:</b> Coimbatore</li>
+</ul>
+</div>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p><a href="mailto:26CS344@kpriet.ac.in">26CS344@kpriet.ac.in</a><br><a href="tel:+919080431353">9080431353</a></p>
+<p class="meta">I hereby declare that the information provided on this page is true to the best of my knowledge.</p>
+</div></footer>
+
+<dialog id="dlg" aria-labelledby="dTitle">
+<div class="d-head"><div><h3 id="dTitle"></h3><div class="meta" id="dWhen"></div></div><button class="close" id="dClose" type="button">Close</button></div>
+<div class="d-body" id="dBody"></div>
+</dialog>
+
+<script>
+var P=[
+{id:"fusion",title:"Fusion Hackathon",when:"Hackathon",sum:"Took part in a team hackathon and worked from problem to prototype.",
+obj:"Take part in a timed hackathon as a first-year student, learn how teams build under a deadline, and contribute to a working idea.",
+stages:[["Understand the problem","Read the problem statement with my team and agreed what we were solving and for whom."],["Plan the solution","Split the work, picked tools we could finish in the time, and decided what a minimum working version looks like."],["Build","Worked on my share of the prototype and checked it against the plan as we went."],["Present","Showed the idea and explained the choices we made."]],
+skills:["Teamwork","Problem solving","Time management","Presenting"],
+out:"First hands-on experience of building under a deadline. It showed me which programming skills to strengthen next."},
+{id:"ml",title:"Machine Learning Using Python",when:"17 Nov 2026",sum:"Learned the machine learning workflow in Python, from data to a trained model.",
+obj:"Understand how a machine learning model is built end to end using Python.",
+stages:[["Prepare data","Learned how data is loaded, cleaned and split into training and test sets."],["Choose a model","Studied common supervised learning methods and when each one fits."],["Train and evaluate","Trained models and measured them on unseen data to see how well they generalise."],["Improve","Looked at overfitting and how to tune a model to do better."]],
+skills:["Python","Machine learning basics","Data preparation","Model evaluation"],
+out:"Completed the Simplilearn SkillUp course and earned the certificate."},
+{id:"aws",title:"AWS Cloud Practitioner Essentials",when:"19 Nov 2026",sum:"Learned what the cloud is and the core AWS services behind it.",
+obj:"Build a foundation in cloud computing and how AWS is organised.",
+stages:[["Cloud concepts","Learned what cloud computing is and why organisations use it."],["Core services","Studied compute, storage, database and networking services at overview level."],["Security and cost","Covered shared responsibility, access control and how AWS pricing works."]],
+skills:["Cloud computing","AWS overview","Cloud security basics"],
+out:"Completed the AWS Training &amp; Certification course. It gives me a base for cloud topics later in my degree."},
+{id:"sf",title:"Salesforce Administrator &amp; App Builder",when:"15 Dec 2026",sum:"Learned to configure Salesforce and build apps without writing code.",
+obj:"Learn how a business platform is administered and how apps are built on it.",
+stages:[["Platform basics","Learned how Salesforce organises data into objects, fields and records."],["Configure","Studied users, security and automation settings that an administrator manages."],["Build apps","Learned how to create apps from objects, layouts and workflows."]],
+skills:["Salesforce","Low-code app building","Data modelling basics"],
+out:"Completed the Simplilearn SkillUp course and earned the certificate."},
+{id:"matlab",title:"MATLAB Onramp",when:"12 Nov 2026",sum:"Finished the full MathWorks MATLAB starter course.",
+obj:"Learn the basics of MATLAB for numerical work.",
+stages:[["Commands and variables","Learned to work with arrays and matrices in the MATLAB environment."],["Plots and data","Practised importing data and plotting it."],["Scripts","Wrote short scripts to automate repeated steps."]],
+skills:["MATLAB","Numerical computing basics","Data plotting"],
+out:"Reached 100% completion of the MathWorks course."},
+{id:"nss",title:"Rural Outreach and Community Empowerment",when:"19 Aug to 8 Sep 2026",sum:"Community programme with the NSS Cell at KPRIET.",
+obj:"Take part in a community outreach programme run by the NSS Cell of my college.",
+stages:[["Prepare","Joined the NSS programme and learned its goals for rural communities."],["Take part","Worked with fellow volunteers on outreach activities."],["Reflect","Thought about how technology and education can help the communities we visited."]],
+skills:["Community service","Teamwork","Communication"],
+out:"Completed the programme from 19 Aug to 8 Sep 2026."}
+];
+var list=document.getElementById("logList"),dlg=document.getElementById("dlg"),last=null;
+P.forEach(function(p){
+var li=document.createElement("li");
+li.innerHTML='<button class="entry" type="button" data-id="'+p.id+'"><span class="when">'+p.when+'</span><span><h3>'+p.title+'</h3><p>'+p.sum+'</p><span class="open">Read how it was developed</span></span></button>';
+list.appendChild(li)});
+list.addEventListener("click",function(e){
+var b=e.target.closest(".entry");if(!b)return;
+var p=P.filter(function(x){return x.id===b.dataset.id})[0];last=b;
+document.getElementById("dTitle").innerHTML=p.title;
+document.getElementById("dWhen").textContent=p.when;
+var s=p.stages.map(function(x){return"<li><b>"+x[0]+"</b>"+x[1]+"</li>"}).join("");
+var t=p.skills.map(function(x){return"<li>"+x+"</li>"}).join("");
+document.getElementById("dBody").innerHTML="<h4>Objective</h4><p>"+p.obj+"</p><h4>How it developed</h4><ol class='stages'>"+s+"</ol><h4>Skills used</h4><ul class='tags'>"+t+"</ul><h4>Outcome</h4><p>"+p.out+"</p>";
+dlg.showModal();dlg.scrollTop=0});
+document.getElementById("dClose").addEventListener("click",function(){dlg.close()});
+dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
+dlg.addEventListener("close",function(){if(last)last.focus()});
+</script>
+</body>
+</html>
